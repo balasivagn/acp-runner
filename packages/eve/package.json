@@ -1,0 +1,29 @@
+{
+  "name": "@balasivagn/eve-acp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "eve custom runner adapter for Agent Client Protocol stdio agents.",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@balasivagn/acp-runner-core": "workspace:*"
+  },
+  "peerDependencies": {
+    "eve": ">=0.13.8"
+  },
+  "devDependencies": {
+    "eve": "link:../../../eve/packages/eve"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "acp-runner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Universal Agent Client Protocol runner core and framework adapters.",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm --filter @balasivagn/acp-runner-core typecheck && pnpm --filter @balasivagn/acp-runner-core build && pnpm --filter @balasivagn/eve-acp typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.7"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@11.8.0"
+}
